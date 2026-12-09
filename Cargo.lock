@@ -2859,7 +2859,7 @@ dependencies = [
 
 [[package]]
 name = "redpulse"
-version = "0.6.6"
+version = "0.6.7"
 dependencies = [
  "anyhow",
  "async-channel",
@@ -2874,6 +2874,7 @@ dependencies = [
  "sysinfo",
  "tokio",
  "url",
+ "winresource",
 ]
 
 [[package]]
@@ -4844,4 +4845,13 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
+]
+
+[[package]]
+name = "winresource"
+version = "0.1.34"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a2bc6d36480b829272a5bdabf08e6dca8004761c1da7e35efef800540c66221b"
+dependencies = [
+ "version_check",
 ]

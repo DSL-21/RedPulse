@@ -2,6 +2,16 @@
 
 All notable RedPulse changes are documented here.
 
+## [0.6.7] - 2026-12-09
+
+### Added
+- Added the RedPulse logo to the repository README.
+- Embedded a multi-resolution RedPulse icon into the Windows executable.
+- Applied the matching icon to the application window and Windows taskbar.
+
+### Notes
+- Branding and Windows build-resource changes only. HTTP behavior, scheduling, request limits, measurement logic and application features are unchanged.
+
 ## [0.6.6] - 2026-11-27
 
 ### Improved
