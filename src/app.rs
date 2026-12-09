@@ -930,12 +930,6 @@ impl RedPulseApp {
 
     fn header(&self, ui: &mut egui::Ui) {
         ui.horizontal(|ui| {
-            ui.label(
-                egui::RichText::new("◈")
-                    .size(24.0)
-                    .strong()
-                    .color(egui::Color32::from_rgb(68, 180, 245)),
-            );
             ui.heading(
                 egui::RichText::new("REDPULSE")
                     .size(21.0)
@@ -972,7 +966,7 @@ impl RedPulseApp {
                     .inner_margin(egui::Margin::symmetric(11, 5))
                     .show(ui, |ui| {
                         ui.label(
-                            egui::RichText::new(format!("● {status}"))
+                            egui::RichText::new(status)
                                 .size(10.5)
                                 .strong()
                                 .color(color),
@@ -1310,7 +1304,7 @@ impl RedPulseApp {
                         .add_enabled(
                             self.running.is_some(),
                             egui::Button::new(
-                                egui::RichText::new("■  Stop run").strong(),
+                                egui::RichText::new("Stop run").strong(),
                             )
                             .min_size(egui::vec2(120.0, 36.0))
                             .fill(egui::Color32::from_rgb(151, 62, 70)),
@@ -2036,25 +2030,25 @@ impl eframe::App for RedPulseApp {
             .show(ctx, |ui| {
                 ui.add_space(12.0);
                 if ui
-                    .selectable_label(self.tab == Tab::Recon, "◈  Protection")
+                    .selectable_label(self.tab == Tab::Recon, "Protection")
                     .clicked()
                 {
                     self.tab = Tab::Recon;
                 }
                 if ui
-                    .selectable_label(self.tab == Tab::Tester, "◉  Traffic Lab")
+                    .selectable_label(self.tab == Tab::Tester, "Traffic Lab")
                     .clicked()
                 {
                     self.tab = Tab::Tester;
                 }
                 if ui
-                    .selectable_label(self.tab == Tab::Results, "▤  Results")
+                    .selectable_label(self.tab == Tab::Results, "Results")
                     .clicked()
                 {
                     self.tab = Tab::Results;
                 }
                 if ui
-                    .selectable_label(self.tab == Tab::About, "ⓘ  About")
+                    .selectable_label(self.tab == Tab::About, "About")
                     .clicked()
                 {
                     self.tab = Tab::About;

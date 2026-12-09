@@ -2,6 +2,15 @@
 
 All notable RedPulse changes are documented here.
 
+## [0.6.8] - 2026-12-09
+
+### Improved
+- Removed unsupported decorative icon glyphs from the application header, status indicator, sidebar navigation and Stop run button so no empty square placeholders appear in the GUI.
+- Kept the existing navigation labels, layout, colors and all application behavior unchanged.
+
+### Notes
+- Presentation-only cleanup. No changes to HTTP request generation, scheduling, limits, measurements, reports or audit behavior.
+
 ## [0.6.7] - 2026-12-09
 
 ### Added
