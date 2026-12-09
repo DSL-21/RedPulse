@@ -1,9 +1,10 @@
 [package]
 name = "redpulse"
-version = "0.6.6"
+version = "0.6.7"
 edition = "2024"
 description = "Rust HTTP performance and infrastructure testing with volatile session history"
 license = "MIT"
+build = "build.rs"
 
 [dependencies]
 anyhow = "1"
@@ -25,3 +26,12 @@ opt-level = 3
 lto = "thin"
 codegen-units = 1
 strip = true
+
+[build-dependencies]
+winresource = { version = "0.1.34", default-features = false }
+
+[package.metadata.winresource]
+FileDescription = "RedPulse HTTP Performance and Resilience Workbench"
+ProductName = "RedPulse"
+OriginalFilename = "RedPulse.exe"
+LegalCopyright = "Copyright (c) 2026 DSL-21"

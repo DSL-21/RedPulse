@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">RedPulse</title>
+  <desc id="desc">Red pulse waveform crossing a wireframe globe inside a segmented red ring, above the RedPulse wordmark.</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6565"/>
+      <stop offset=".48" stop-color="#ef2028"/>
+      <stop offset="1" stop-color="#9d0710"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e9ef"/>
+      <stop offset="1" stop-color="#707b89"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#050608"/>
+  <g transform="translate(0 6)">
+    <circle cx="600" cy="320" r="238" fill="none" stroke="#1b222c" stroke-width="2"/>
+    <circle cx="600" cy="320" r="238" fill="none" stroke="url(#red)" stroke-width="28" stroke-linecap="butt" stroke-dasharray="1010 118" transform="rotate(-42 600 320)" filter="url(#glow)"/>
+    <g fill="none" stroke="#596474" stroke-width="6" opacity=".58">
+      <ellipse cx="600" cy="320" rx="191" ry="220"/>
+      <ellipse cx="600" cy="320" rx="102" ry="220"/>
+      <path d="M409 320h382M425 232q175 42 350 0M425 408q175-42 350 0M474 135q126 40 252 0M474 505q126-40 252 0"/>
+      <path d="M600 100v440"/>
+    </g>
+    <path d="M270 326h202l43-72 57 143 78-226 58 302 76-219 43 72h135" fill="none" stroke="#9e101a" stroke-width="28" stroke-linejoin="miter" opacity=".58" filter="url(#glow)"/>
+    <path d="M270 326h202l43-72 57 143 78-226 58 302 76-219 43 72h135" fill="none" stroke="url(#red)" stroke-width="15" stroke-linejoin="miter" stroke-linecap="square" filter="url(#glow)"/>
+    <circle cx="1035" cy="326" r="12" fill="#fff" filter="url(#glow)"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="154" font-style="italic" font-weight="900" letter-spacing="-8">
+    <text x="192" y="690" fill="url(#red)">RED</text>
+    <text x="505" y="690" fill="url(#steel)">PULSE</text>
+  </g>
+  <path d="M250 724h560" stroke="url(#red)" stroke-width="9"/>
+  <path d="M836 724h42l20-18h-42zm70 0h42l20-18h-42zm70 0h42l20-18h-42z" fill="#e51e29"/>
+</svg>

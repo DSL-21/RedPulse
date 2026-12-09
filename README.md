@@ -1,5 +1,9 @@
 # RedPulse
 
+<p align="center">
+  <img src="assets/redpulse-logo.svg" alt="RedPulse logo" width="720">
+</p>
+
 **RedPulse** is a native Windows HTTP load-testing and infrastructure-resilience workbench written in Rust. It is a portfolio project focused on a high-performance traffic engine, accurate measurements, and practical testing of HTTP services and load-balanced deployments.
 
 [![CI](https://github.com/DSL-21/RedPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/DSL-21/RedPulse/actions/workflows/ci.yml)
@@ -12,7 +16,7 @@ Open [GitHub Releases](https://github.com/DSL-21/RedPulse/releases) and download
 
 ## Current capabilities
 
-- Native Windows desktop UI built with egui / eframe.
+- Native Windows desktop UI built with egui / eframe, using the RedPulse icon in the application window and executable.
 - Rust async HTTP engine built on Tokio and Reqwest with Rustls.
 - HTTP/1.1 and HTTP/2 support, with the negotiated protocol recorded per response.
 - Constant Arrival Rate and Closed Loop traffic-generation models.
@@ -122,6 +126,10 @@ A useful benchmark should identify whether the generator, network path, or targe
 For each completed request, RedPulse records elapsed time, response latency, HTTP status, measured response bytes, and transport/body-read errors. HTTP latency percentiles include HTTP responses (including 4xx and 5xx) and exclude transport failures. Redirects are not followed, so the configured endpoint response is measured directly.
 
 The interface retains the most recent 10,000 request samples and the most recent 10,000 chart points for display and export; aggregate counters and latency histogram statistics continue to cover the full run. Completed tests are serialized into compact in-memory session entries. RedPulse retains at most 50 entries and at most 64 MiB of serialized run data; when a limit is reached, the oldest entries are removed and the UI reports how many were evicted. The response body measurement limit is 2 MiB per request. POST JSON bodies are validated and limited to 256 KiB. These are per-sample memory/measurement safeguards, not global request-rate or worker ceilings.
+
+## Application branding
+
+The repository includes the RedPulse logo in assets/redpulse-logo.svg, a multi-resolution Windows icon in assets/redpulse.ico, and the matching PNG used by the application window. The Windows icon is embedded into the release executable during the build.
 
 ## Build from source
 
