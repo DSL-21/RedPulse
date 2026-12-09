@@ -1,15 +1,15 @@
-# RedPulse 0.6.7
+# RedPulse 0.6.8
 
-RedPulse 0.6.7 adds the project visual identity to the repository and Windows application.
+RedPulse 0.6.8 is a focused interface-cleanup release.
 
-## Branding
-- Added the RedPulse logo to the README.
-- Added a multi-resolution Windows application icon and embedded it into RedPulse.exe.
-- Applied the matching PNG icon to the application window and taskbar.
-- Added Windows executable product metadata for RedPulse.
+## Interface
+- Removed unsupported decorative glyphs that appeared as empty squares in the application header and status pill.
+- Removed the same glyphs from the Protection, Traffic Lab, Results and About navigation labels.
+- Removed the decorative stop glyph from the Stop run button.
+- Kept the existing labels, layout, colors, controls and navigation behavior.
 
 ## Compatibility
-- Branding and build-resource changes only.
-- No changes to HTTP request generation, scheduling, worker or request limits, measurements, reports, or application behavior.
+- Presentation-only changes.
+- No changes to HTTP request generation, scheduling, worker/RPS/request-budget values, measurements, report exports or Protection Audit behavior.
 
 Use RedPulse only against systems you own or are explicitly authorized to test.
