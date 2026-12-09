@@ -965,12 +965,7 @@ impl RedPulseApp {
                     .corner_radius(egui::CornerRadius::same(20))
                     .inner_margin(egui::Margin::symmetric(11, 5))
                     .show(ui, |ui| {
-                        ui.label(
-                            egui::RichText::new(status)
-                                .size(10.5)
-                                .strong()
-                                .color(color),
-                        );
+                        ui.label(egui::RichText::new(status).size(10.5).strong().color(color));
                     });
             });
         });
